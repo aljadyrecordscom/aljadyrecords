@@ -6,8 +6,7 @@
 <title>Confidentialité &amp; Conditions de Vente — ALJADY RECORDS™</title>
 <meta name="robots" content="noindex, follow">
 <link rel="icon" href="/favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 :root {
   --black: #060608;
@@ -178,11 +177,12 @@ footer.legal-footer {
       Le site <strong>aljadyrecords.com</strong> ne dépose lui-même aucun cookie de suivi ou de publicité et ne demande aucun compte utilisateur. En dehors du formulaire d'inscription à la newsletter (facultatif, décrit ci-dessous), aucune donnée personnelle n'est collectée par le site pour son propre usage, à l'exception des éléments techniques suivants :
     </p>
     <ul>
-      <li><strong>Google Fonts</strong> — les polices sont chargées depuis les serveurs de Google, susceptibles de traiter l'adresse IP du visiteur selon la politique de confidentialité de Google.</li>
+      <li><strong>Google Fonts</strong> — les polices sont hébergées directement sur notre propre serveur ; aucune requête n'est envoyée à Google, aucune adresse IP ne lui est transmise.</li>
       <li><strong>Compteur de « likes » par titre</strong> — traité par un service technique (Cloudflare Workers) qui voit brièvement l'adresse IP du visiteur, uniquement pour éviter les votes multiples. Cette donnée est conservée 24 heures maximum puis supprimée automatiquement ; aucun profil ni suivi individuel n'est constitué.</li>
       <li><strong>Email volontaire (contact)</strong> — toute information transmise par le visiteur via le widget de contact n'est utilisée que pour répondre à sa demande, sans transfert à des tiers ni démarchage.</li>
       <li><strong>Newsletter</strong> — si vous vous inscrivez volontairement via le formulaire prévu à cet effet, votre adresse email est transmise à notre prestataire d'envoi d'emails <strong>Brevo</strong> (Sendinblue SAS, société française, hébergement dans l'Union Européenne), uniquement pour vous envoyer les actualités du label (sorties, clips) que vous avez demandées. Une confirmation par email (double opt-in) vous est demandée avant tout ajout définitif à la liste. Vous pouvez vous désinscrire à tout moment via le lien présent dans chaque email envoyé. Cette adresse n'est ni vendue ni partagée avec un tiers autre que Brevo en tant que sous-traitant technique.</li>
       <li><strong>Mémoire locale du navigateur (localStorage)</strong> — lorsque vous cliquez « like » sur un titre, ce choix est enregistré localement dans votre navigateur (pas un cookie, mais une mémoire technique équivalente) afin que le cœur reste rempli si vous revenez sur la page. Cette donnée reste sur votre appareil, n'est pas transmise à un serveur tiers, ne contient aucune donnée personnelle et ne sert à aucun suivi ou profilage.</li>
+      <li><strong>Traducteur (Google Translate)</strong> — si vous choisissez d'afficher le site dans une autre langue via le sélecteur prévu à cet effet, un cookie technique (<code>googtrans</code>) est déposé pour mémoriser ce choix, et le script de traduction de Google n'est chargé qu'à ce moment-là — jamais avant, jamais sans action de votre part. Ce cookie est strictement nécessaire à la fonctionnalité demandée et ne sert à aucun suivi.</li>
     </ul>
 
     <h3>Achats et paiement</h3>
@@ -217,13 +217,14 @@ footer.legal-footer {
   <section id="cookies">
     <h2>2. Politique de Cookies</h2>
     <p>
-      Le site <strong>aljadyrecords.com</strong> ne dépose <strong>aucun cookie</strong> — ni cookie de suivi, ni cookie publicitaire, ni cookie de mesure d'audience classique. C'est pourquoi aucun bandeau de consentement aux cookies n'est affiché : la loi (directive ePrivacy et RGPD) n'impose ce bandeau que lorsqu'un site dépose des cookies non strictement nécessaires, ce qui n'est pas le cas ici.
+      Le site <strong>aljadyrecords.com</strong> ne dépose aucun cookie de suivi, aucun cookie publicitaire et aucun cookie de mesure d'audience classique. Un seul cookie, strictement nécessaire et déclenché uniquement par une action volontaire du visiteur (changement de langue), existe sur ce site — voir ci-dessous. C'est pourquoi aucun bandeau de consentement aux cookies n'est affiché : la loi (directive ePrivacy et RGPD) n'impose ce bandeau que lorsqu'un site dépose des cookies non strictement nécessaires, ce qui n'est pas le cas ici.
     </p>
     <h3>Ce que nous utilisons à la place</h3>
     <ul>
       <li><strong>Cloudflare Web Analytics</strong> — mesure la fréquentation générale du site sans cookie et sans identifiant individuel (conçu nativement pour fonctionner sans bandeau de consentement).</li>
       <li><strong>Mémoire locale du navigateur (localStorage)</strong> — utilisée uniquement pour retenir vos « likes » sur les titres. Reste sur votre appareil, ne quitte jamais votre navigateur, et est strictement nécessaire au fonctionnement de cette fonctionnalité — elle ne nécessite donc pas de consentement séparé.</li>
-      <li><strong>Google Fonts</strong> — les polices de caractères sont chargées depuis les serveurs de Google, ce qui expose votre adresse IP à Google au moment du chargement de la page, selon leur propre politique de confidentialité. Google Fonts ne dépose pas de cookie dans ce mode de chargement.</li>
+      <li><strong>Traducteur (cookie <code>googtrans</code>)</strong> — déposé uniquement si vous cliquez pour afficher le site dans une autre langue ; le script de traduction Google n'est chargé qu'à ce moment-là, jamais avant. Strictement nécessaire à la fonctionnalité demandée par le visiteur, donc exempté de consentement préalable.</li>
+      <li><strong>Google Fonts</strong> — les polices de caractères sont désormais hébergées directement sur notre propre serveur ; aucune requête n'est envoyée aux serveurs de Google, aucune adresse IP ne leur est transmise.</li>
     </ul>
     <h3>Sites et services tiers</h3>
     <p>

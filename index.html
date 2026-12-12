@@ -2505,20 +2505,22 @@ footer { background: rgba(6,6,8,0.8); }
               <div class="coming-soon-bubble">✦ COMING SOON ✦</div>
             </div>
             <button class="btn-like" data-song="La_Copertina" onclick="toggleLike(this)">♡ LIKE</button>
-            <span class="listen-full">🎧 Titre complet sur Spotify dès sa sortie — date à annoncer <span class="lf-note">(🇮🇹 🇬🇧 🇪🇸 🇫🇷 bientôt)</span></span>
+            <span class="listen-full">🎧 Titre complet sur Spotify dès sa sortie — date à annoncer <span class="lf-note">(🇮🇹 🇬🇧 🇪🇸 🇫🇷 🇷🇺 bientôt)</span></span>
             <div class="flag-btns">
-              <button class="flag-btn" data-song="La_Copertina" data-lang="IT" onclick="playPreview(this)"><span class="flag-emoji">🇮🇹</span>IT<span class="flag-coming">🎵 COMING SOON</span></button>
-              <button class="flag-btn" data-song="La_Copertina" data-lang="EN" onclick="playPreview(this)"><span class="flag-emoji">🇬🇧</span>EN<span class="flag-coming">🎵 COMING SOON</span></button>
-              <button class="flag-btn" data-song="La_Copertina" data-lang="ES" onclick="playPreview(this)"><span class="flag-emoji">🇪🇸</span>ES<span class="flag-coming">🎵 COMING SOON</span></button>
-              <button class="flag-btn" data-song="La_Copertina" data-lang="FR" onclick="playPreview(this)"><span class="flag-emoji">🇫🇷</span>FR<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="La_Copertina" data-lang="IT" onclick="playPreview(this)"><span class="flag-emoji">🇮🇹</span>IT</button>
+              <button class="flag-btn" data-song="La_Copertina" data-lang="EN" onclick="playPreview(this)"><span class="flag-emoji">🇬🇧</span>EN</button>
+              <button class="flag-btn" data-song="La_Copertina" data-lang="ES" onclick="playPreview(this)"><span class="flag-emoji">🇪🇸</span>ES</button>
+              <button class="flag-btn" data-song="La_Copertina" data-lang="FR" onclick="playPreview(this)"><span class="flag-emoji">🇫🇷</span>FR</button>
+              <button class="flag-btn" data-song="La_Copertina" data-lang="RU" onclick="playPreview(this)"><span class="flag-emoji">🇷🇺</span>RU</button>
             </div>
+            <span class="hook-hint">👈</span>
           </div>
           <div class="disco-patamu">Patamu n° 286485</div>
         </div>
         <div class="disco-panel-meta">
           <div>GENRE <span>Pop-Rock Sinfonico</span></div>
           <div>VOIX <span>Baryton masculin</span></div>
-          <div>LANGUES <span>IT · EN · FR · ES</span></div>
+          <div>LANGUES <span>IT · EN · FR · ES · RU</span></div>
           <div>STATO <span>In lavorazione</span></div>
         </div>
       </div>
@@ -3960,7 +3962,7 @@ function revealFooterEmail() {
 const audioMap = {
   Ghost_Me:          { IT: '/audio/GHOST-ME-IT-hook.mp3', EN: '/audio/GHOST-ME-EN-hook.mp3', ES: '/audio/GHOST-ME-ES-hook.mp3', FR: '/audio/GHOST-ME-FR-hook.mp3' },
   Sono_Perfetta:     { IT: '/audio/SONO-PERFETTA-IT-hook.mp3', EN: '/audio/SONO-PERFETTA-EN-hook.mp3?v=1', ES: null, FR: '/audio/SONO-PERFETTA-FR-hook.mp3?v=1' },
-  La_Copertina:      { IT: null, EN: null, ES: null, FR: null },
+  La_Copertina:      { IT: '/audio/LA-COPERTINA-IT-hook.mp3?v=1', EN: '/audio/LA-COPERTINA-EN-hook.mp3?v=1', ES: '/audio/LA-COPERTINA-ES-hook.mp3?v=1', FR: '/audio/LA-COPERTINA-FR-hook.mp3?v=1', RU: '/audio/LA-COPERTINA-RU-hook.mp3?v=1' },
   Ma_Karma:          { IT: '/audio/MA-KARMA-IT-hook.mp3?v=2', EN: null, ES: null, FR: null },
   Acqua_e_Fuoco:     { IT: null, EN: null, ES: null, FR: '/audio/ACQUA-E-FUOCO-FR-hook.mp3?v=1' },
   The_Last_Day:      { IT: null, EN: null, ES: null, FR: '/audio/THE-LAST-DAY-FR-hook.mp3?v=1' },

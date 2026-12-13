@@ -2086,6 +2086,8 @@ footer {
 footer { background: rgba(6,6,8,0.8); }
 .footer-cap{display:inline-flex;opacity:.18;transition:opacity .4s;margin-left:6px}.footer-cap:hover,.footer-cap:focus-visible{opacity:.7}.footer-cap img{width:22px;height:22px;border-radius:50%;display:block}
 </style>
+<style id="gen-css">.gen-wrap{position:relative;display:inline-flex}.gen-star{position:absolute;top:-11px;right:-9px;width:20px;height:20px;padding:0;border:0;border-radius:50%;background:transparent;color:#e8c766;font-size:15px;line-height:20px;cursor:pointer;text-shadow:0 0 6px rgba(232,199,102,.8);animation:genPulse 1.3s ease-in-out infinite}.gen-star:focus-visible{outline:2px solid #e8c766;outline-offset:2px}@keyframes genPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){.gen-star{animation:none}}
+.gen-ov{position:fixed;inset:0;z-index:10000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.72)}.gen-box{position:relative;max-width:440px;width:100%;padding:34px 28px 30px;background:#000;border:1px solid #c9a84c;border-radius:14px;box-shadow:0 0 0 4px rgba(201,168,76,.12),0 10px 40px rgba(0,0,0,.6);text-align:center;color:#eee6d2;font-family:"Manrope",sans-serif}.gen-box h3{margin:0 0 4px;font-family:"Cinzel",serif;font-size:1.25rem;letter-spacing:.06em;color:#e8c766}.gen-sub{margin:0 0 18px;font-style:italic;color:#c9a84c}.gen-tag{margin:0 0 6px;font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#bdb3a0}.gen-one{margin:14px 0 8px;font-family:"Cinzel",serif;font-size:1.6rem;letter-spacing:.14em;color:#e8c766}.gen-txt{margin:0;line-height:1.6}.gen-x{position:absolute;top:8px;right:10px;width:32px;height:32px;border:0;background:transparent;color:#c9a84c;font-size:20px;cursor:pointer}.gen-x:focus-visible{outline:2px solid #e8c766}</style>
 <style id="ck-info-css">.ck-info{position:fixed;left:12px;right:12px;bottom:16px;margin:0 auto;z-index:9999;max-width:560px;display:flex;gap:12px;align-items:center;padding:12px 16px;border:1px solid rgba(201,168,76,.45);border-radius:12px;background:rgba(14,12,20,.96);color:#eee6d2;font:13px/1.45 "Space Mono","Manrope",monospace,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.4)}.ck-info a{color:#c9a84c}.ck-info button{flex:none;background:#c9a84c;color:#141018;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}.ck-info button:focus-visible{outline:2px solid #fff;outline-offset:2px}</style>
 </head>
 <body>
@@ -2432,7 +2434,7 @@ footer { background: rgba(6,6,8,0.8); }
             <span class="listen-full">🎧 Écouter le titre complet sur Spotify — sorti le 11.09.2026 ▼ <span class="lf-note">(🇮🇹 🇬🇧 🇪🇸 🇫🇷 disponibles)</span></span>
             <div class="flag-btns">
               <a class="flag-btn full" href="https://distrokid.com/hyperfollow/lucataraz/ghost-me-i-ghost-you-4?ref=site" target="_blank" rel="noopener" title="Titre complet — Spotify, Apple Music, Deezer…"><span class="flag-emoji">🇮🇹</span>IT</a>
-              <a class="flag-btn full" href="https://distrokid.com/hyperfollow/lucataraz/ghost-me-i-ghost-you-3?ref=site" target="_blank" rel="noopener" title="Titre complet — Spotify, Apple Music, Deezer…"><span class="flag-emoji">🇬🇧</span>EN</a>
+              <span class="gen-wrap"><a class="flag-btn full" href="https://distrokid.com/hyperfollow/lucataraz/ghost-me-i-ghost-you-3?ref=site" target="_blank" rel="noopener" title="Titre complet — Spotify, Apple Music, Deezer…"><span class="flag-emoji">🇬🇧</span>EN</a><button type="button" class="gen-star" aria-label="Ghost me, I Ghost you — tender version · la genesi" title="La genesi" onclick="event.stopPropagation();openGenesis()">★</button></span>
               <a class="flag-btn full" href="https://distrokid.com/hyperfollow/lucataraz/ghost-me-i-ghost-you-?ref=site" target="_blank" rel="noopener" title="Titre complet — Spotify, Apple Music, Deezer…"><span class="flag-emoji">🇪🇸</span>ES</a>
               <a class="flag-btn full" href="https://distrokid.com/hyperfollow/lucataraz/ghost-me-i-ghost-you-2?ref=site" target="_blank" rel="noopener" title="Titre complet — Spotify, Apple Music, Deezer…"><span class="flag-emoji">🇫🇷</span>FR</a>
             </div>
@@ -4551,5 +4553,18 @@ function setSiteLang(l){
 var d=document.createElement('div');d.className='ck-info';d.setAttribute('role','note');d.innerHTML='<span>🍪 Ce site n\u2019utilise <b>aucun cookie de suivi ni publicitaire</b>. Mesure d\u2019audience anonyme, sans cookie. <a href="/legal.html#cookies">En savoir plus</a></span><button type="button">OK</button>';
 d.querySelector('button').onclick=function(){try{localStorage.setItem('aljady_cookie_info','1');}catch(e){}d.remove();};
 document.body.appendChild(d);})();</script>
+<script>
+function openGenesis(){
+  if(document.querySelector('.gen-ov'))return;
+  var o=document.createElement('div');o.className='gen-ov';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label','Ghost me, I Ghost you — tender version');
+  o.innerHTML='<div class="gen-box notranslate" translate="no"><button type="button" class="gen-x" aria-label="Chiudi">✕</button><h3>GHOST ME, I GHOST YOU</h3><p class="gen-sub">(tender version)</p><p class="gen-tag">inedita · — la genesi —</p><p class="gen-one">«THE ONE»</p><p class="gen-txt">che ha dato più coraggio allo scrittore per creare altre canzoni.</p></div>';
+  var prev=document.activeElement;
+  function close(){o.remove();document.removeEventListener('keydown',k);if(prev&&prev.focus)prev.focus();}
+  function k(e){if(e.key==='Escape')close();}
+  o.addEventListener('click',function(e){if(e.target===o||e.target.classList.contains('gen-x'))close();});
+  document.addEventListener('keydown',k);
+  document.body.appendChild(o);o.querySelector('.gen-x').focus();
+}
+</script>
 </body>
 </html>

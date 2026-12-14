@@ -213,6 +213,17 @@ nav {
 }
 .nav-links a:hover { color: var(--gold); }
 .nav-links a:hover::after { right: 0; }
+.nav-links > li { display:flex; align-items:center; }
+.nav-fam { position: relative; }
+.nav-fam-btn { background:none; border:0; padding:0; cursor:pointer; font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--light); transition: color .3s; }
+.nav-fam-btn::after { content:' ▾'; font-size:.55rem; color: var(--gold); }
+.nav-fam:hover .nav-fam-btn, .nav-fam.open .nav-fam-btn, .nav-fam-btn:focus-visible { color: var(--gold); }
+.nav-fam-btn:focus-visible { outline:1px solid var(--gold); outline-offset:4px; }
+.nav-sub { list-style:none; position:absolute; top:100%; left:50%; transform:translateX(-50%); min-width:170px; margin:0; padding:.9rem 1.1rem; display:none; flex-direction:column; gap:.85rem; background:rgba(8,8,10,.97); border:1px solid rgba(201,168,76,.35); border-radius:6px; box-shadow:0 12px 30px rgba(0,0,0,.5); z-index:1000; }
+.nav-fam::before { content:''; position:absolute; top:100%; left:-10px; right:-10px; height:14px; }
+.nav-sub { margin-top:12px; }
+.nav-fam:hover .nav-sub, .nav-fam:focus-within .nav-sub, .nav-fam.open .nav-sub { display:flex; }
+.nav-sub a { white-space:nowrap; }
 
 /* Hamburger — masqué sur desktop, affiché seulement sous 600px */
 .nav-hamburger {
@@ -255,6 +266,10 @@ nav {
   text-decoration: none;
 }
 .mobile-nav-links a:hover { color: var(--gold); }
+.mobile-nav-links .mob-fam { font-family: var(--font-mono); font-size:.6rem; letter-spacing:.25em; text-transform:uppercase; color: var(--gold); opacity:.8; margin-top:.9rem; }
+.mobile-nav-overlay { overflow-y:auto; align-items:flex-start; padding:90px 0 40px; }
+.mobile-nav-links { gap:.95rem !important; margin:auto; }
+.mobile-nav-links a { font-size:.95rem !important; }
 
 /* ═══════════════════════════════════════════════════
    HERO
@@ -2156,15 +2171,12 @@ footer { background: rgba(6,6,8,0.8); }
   <a href="#hero" class="nav-logo notranslate" translate="no">ALJADY<span> RECORDS™</span></a>
   <div style="display:flex;align-items:center;gap:2rem;">
     <ul class="nav-links">
-      <li><a href="#about">Label</a></li>
-      <li><a href="#artist">Artiste</a></li>
-      <li><a href="#compilation">Compilation</a></li>
-      <li><a href="#casting">Casting</a></li>
-      <li><a href="#events">Events</a></li>
-      <li><a href="#fans">Fans</a></li>
-      <li><a href="#boutique">Boutique</a></li>
-      <li><a href="#droits">Droits</a></li>
-      <li><a href="#collaboration">Collaboration</a></li>
+      <li class="nav-fam"><button type="button" class="nav-fam-btn" aria-expanded="false" aria-haspopup="true">Label</button>
+        <ul class="nav-sub"><li><a href="#about">Le label</a></li><li><a href="#artist">Artiste</a></li><li><a href="#droits">Droits</a></li></ul></li>
+      <li class="nav-fam"><button type="button" class="nav-fam-btn" aria-expanded="false" aria-haspopup="true">Musique</button>
+        <ul class="nav-sub"><li><a href="#compilation">Compilation</a></li><li><a href="#boutique">Boutique</a></li></ul></li>
+      <li class="nav-fam"><button type="button" class="nav-fam-btn" aria-expanded="false" aria-haspopup="true">Communauté</button>
+        <ul class="nav-sub"><li><a href="#fans">Fans</a></li><li><a href="#events">Events</a></li><li><a href="#casting">Casting</a></li><li><a href="#collaboration">Collaboration</a></li></ul></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="lang-switch notranslate" translate="no" aria-label="Langue">
@@ -2180,15 +2192,19 @@ footer { background: rgba(6,6,8,0.8); }
 <!-- ═══ MENU MOBILE ═══ -->
 <div class="mobile-nav-overlay" id="mobileNavOverlay">
   <ul class="mobile-nav-links" onclick="toggleMobileNav()">
-    <li><a href="#about">Label</a></li>
+    <li class="mob-fam">Label</li>
+    <li><a href="#about">Le label</a></li>
     <li><a href="#artist">Artiste</a></li>
-    <li><a href="#compilation">Compilation</a></li>
-    <li><a href="#casting">Casting</a></li>
-    <li><a href="#events">Events</a></li>
-    <li><a href="#fans">Fans</a></li>
-    <li><a href="#boutique">Boutique</a></li>
     <li><a href="#droits">Droits</a></li>
+    <li class="mob-fam">Musique</li>
+    <li><a href="#compilation">Compilation</a></li>
+    <li><a href="#boutique">Boutique</a></li>
+    <li class="mob-fam">Communauté</li>
+    <li><a href="#fans">Fans</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#casting">Casting</a></li>
     <li><a href="#collaboration">Collaboration</a></li>
+    <li class="mob-fam">&nbsp;</li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </div>
@@ -4588,6 +4604,19 @@ function openGenesis(){
   document.addEventListener('keydown',k);
   document.body.appendChild(o);o.querySelector('.gen-x').focus();
 }
+</script>
+<script>
+(function(){
+  var fams=document.querySelectorAll('.nav-fam');
+  function closeAll(ex){fams.forEach(function(f){if(f!==ex){f.classList.remove('open');f.querySelector('.nav-fam-btn').setAttribute('aria-expanded','false');}});}
+  fams.forEach(function(f){
+    var b=f.querySelector('.nav-fam-btn');
+    b.addEventListener('click',function(e){e.stopPropagation();var o=!f.classList.contains('open');closeAll(f);f.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');});
+    f.querySelectorAll('.nav-sub a').forEach(function(a){a.addEventListener('click',function(){closeAll();if(document.activeElement)document.activeElement.blur();});});
+  });
+  document.addEventListener('click',function(){closeAll();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+})();
 </script>
 </body>
 </html>

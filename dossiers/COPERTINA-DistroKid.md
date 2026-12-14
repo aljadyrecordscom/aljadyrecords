@@ -1,6 +1,8 @@
-# Copertina — Dossier de dépôt DistroKid
+# La Copertina — Dossier de dépôt DistroKid
 
 Dossier interne (non lié au site public) pour garder trace des codes officiels de cette sortie.
+
+Il s'agit de **« La Copertina »** (catalogue n°3, ballade pour la mère de l'artiste, Patamu n° 286485 · 300672 · 319611), sortie en 5 langues. Les titres de pistes ci-dessous viennent du dossier DistroKid brut, avec le suffixe **« AI »** ajouté automatiquement par DistroKid (déclaration de contenu assisté par IA côté plateforme) — **ce suffixe n'apparaît pas et n'apparaîtra pas sur le site**, qui garde le vrai titre « La Copertina ».
 
 ## Informations générales
 - **Artiste** : LucaTaraz
@@ -8,19 +10,20 @@ Dossier interne (non lié au site public) pour garder trace des codes officiels 
 - **Upload date** : 12 décembre 2026
 - **Release date** : 25 décembre 2026
 - **UPC (DistroKid)** : 722000146877
+- **Patamu** : n° 319611 (dépôt 5 langues, 12/12/2026) — https://www.patamu.com/index.php/it/certificate/319611-783
 
-## Pistes
+## Pistes (titres bruts DistroKid, avec suffixe AI auto-généré)
 
-| # | Titre | Langue | ISRC | Lien Credits (public) |
-|---|-------|--------|------|------------------------|
-| 1 | Copertina AI | IT | QTAJJ2624475 | https://distrokid.com/credits/track/?id=DBB25618-3CE1-4566-ADEEFDAA920BD171,1 |
-| 2 | Doudoune AI | FR | QTAJJ2624476 | https://distrokid.com/credits/track/?id=DBB25618-3CE1-4566-ADEEFDAA920BD171,2 |
-| 3 | Cover AI | EN | QTAJJ2624477 | https://distrokid.com/credits/track/?id=DBB25618-3CE1-4566-ADEEFDAA920BD171,3 |
-| 4 | Funda AI | ES | QTAJJ2624478 | https://distrokid.com/credits/track/?id=DBB25618-3CE1-4566-ADEEFDAA920BD171,4 |
-| 5 | Одеяльце AI | RU | QTAJJ2624479 | https://distrokid.com/credits/track/?id=DBB25618-3CE1-4566-ADEEFDAA920BD171,5 |
+| # | Titre DistroKid | Langue | ISRC |
+|---|------------------|--------|------|
+| 1 | Copertina AI | IT | QTAJJ2624475 |
+| 2 | Doudoune AI | FR | QTAJJ2624476 |
+| 3 | Cover AI | EN | QTAJJ2624477 |
+| 4 | Funda AI | ES | QTAJJ2624478 |
+| 5 | Одеяльце AI | RU | QTAJJ2624479 |
+
+Lien Credits public (par piste) : `https://distrokid.com/credits/track/?id=DBB25618-3CE1-4566-ADEEFDAA920BD171,<n°>`
 
 ## Notes
-- Même chanson, titre traduit par langue ("couverture/couette" dans chaque langue).
-- Pas encore de dépôt Patamu mentionné pour cette sortie — à confirmer.
-- Pas de cover ni d'audio reçus pour l'instant côté site public — l'entrée sur aljadyrecords.com reste à faire une fois ces éléments disponibles (voir section "Titre en préparation" du sous-menu Compilation).
 - Liens DistroKid **privés, à ne jamais publier sur le site** : Download (vault), Audio Swap, Vizy (gallery) — accès au tableau de bord DistroKid uniquement.
+- Les codes UPC/ISRC ci-dessus sont désormais affichés sur le site, dans la fiche « La Copertina », à côté des numéros Patamu.

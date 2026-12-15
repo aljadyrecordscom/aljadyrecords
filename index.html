@@ -3220,6 +3220,42 @@ footer { background: rgba(6,6,8,0.8); }
           <div class="disco-patamu">Patamu — N/A (non encore déposé)</div>
         </div>
       </div>
+
+      <!-- N°23 — NON È ORA (IT · FR · EN) -->
+      <div class="disco-row reveal" onclick="toggleDiscoRow(this)">
+        <div class="disco-thumb"><div class="disco-thumb-num">23</div><img loading="lazy" src="/covers/NON-E-ORA.jpg" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" alt="Non è ora — cover" class="disco-cover-img" data-song="Non_E_Ora"></div>
+        <div class="disco-info">
+          <div class="disco-title notranslate" translate="no">Non è ora</div>
+          <div class="disco-subtitle notranslate" translate="no">Ce n'est pas l'heure · Not Yet</div>
+          <div class="disco-genre">BALLADE CINÉMATOGRAPHIQUE · PIANO · VIOLONCELLE</div>
+        </div>
+        <div class="disco-arrow">▼</div>
+      </div>
+      <div class="disco-panel">
+        <div class="disco-panel-desc">Une photo, une nuit, une bouteille… et un défi lancé au destin. Du noir le plus profond jusqu'à la lumière d'un matin : un motif de piano qui naît en mineur et renaît en majeur, un violoncelle qui prie, une voix qui se relève. Parce que le vrai courage, c'est de vivre chaque jour. <em>Non è ora</em> — ce n'est pas l'heure.
+          <div class="disco-panel-actions">
+            <div class="btn-buy-wrap">
+              <button class="btn-buy-cs">🛒 BUY!</button>
+              <div class="coming-soon-bubble">✦ COMING SOON ✦</div>
+            </div>
+            <button class="btn-like" data-song="Non_E_Ora" onclick="toggleLike(this)">♡ LIKE</button>
+            <span class="listen-full">🎧 Titre complet sur Spotify dès sa sortie — date à annoncer <span class="lf-note">(🇮🇹 🇫🇷 🇬🇧 bientôt)</span></span>
+            <div class="flag-btns">
+              <button class="flag-btn" data-song="Non_E_Ora" data-lang="IT" onclick="playPreview(this)"><span class="flag-emoji">🇮🇹</span>IT</button>
+              <button class="flag-btn" data-song="Non_E_Ora" data-lang="FR" onclick="playPreview(this)"><span class="flag-emoji">🇫🇷</span>FR</button>
+              <button class="flag-btn" data-song="Non_E_Ora" data-lang="EN" onclick="playPreview(this)"><span class="flag-emoji">🇬🇧</span>EN</button>
+            </div>
+            <span class="hook-hint">👈</span>
+          </div>
+          <div class="disco-patamu">Patamu — dépôt en cours (IT-FR-EN)</div>
+        </div>
+        <div class="disco-panel-meta">
+          <div>GENRE <span>Ballade cinématographique</span></div>
+          <div>VOIX <span>Baryton masculin — voix de l'auteur (LTVox)</span></div>
+          <div>LANGUES <span>IT · FR · EN</span></div>
+          <div>STATO <span>In lavorazione</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -4022,6 +4058,7 @@ function revealFooterEmail() {
 const audioMap = {
   Ghost_Me:          { IT: '/audio/GHOST-ME-IT-hook.mp3', EN: '/audio/GHOST-ME-EN-hook.mp3', ES: '/audio/GHOST-ME-ES-hook.mp3', FR: '/audio/GHOST-ME-FR-hook.mp3' },
   Sono_Perfetta:     { IT: '/audio/SONO-PERFETTA-IT-hook.mp3', EN: '/audio/SONO-PERFETTA-EN-hook.mp3?v=1', ES: null, FR: '/audio/SONO-PERFETTA-FR-hook.mp3?v=1' },
+  Non_E_Ora:         { IT: '/audio/NON-E-ORA-IT-hook.mp3?v=1', FR: '/audio/NON-E-ORA-FR-hook.mp3?v=1', EN: '/audio/NON-E-ORA-EN-hook.mp3?v=1' },
   La_Copertina:      { IT: '/audio/LA-COPERTINA-IT-hook.mp3?v=1', EN: '/audio/LA-COPERTINA-EN-hook.mp3?v=1', ES: '/audio/LA-COPERTINA-ES-hook.mp3?v=1', FR: '/audio/LA-COPERTINA-FR-hook.mp3?v=1', RU: '/audio/LA-COPERTINA-RU-hook.mp3?v=1' },
   Ma_Karma:          { IT: '/audio/MA-KARMA-IT-hook.mp3?v=2', EN: null, ES: null, FR: null },
   Acqua_e_Fuoco:     { IT: null, EN: null, ES: null, FR: '/audio/ACQUA-E-FUOCO-FR-hook.mp3?v=1' },
@@ -4054,6 +4091,7 @@ function toggleDiscoRow(row) {
 
 // Cover par langue — ajouter une ligne ici quand une nouvelle chanson a ses 4 covers
 const coverMap = {
+  Non_E_Ora: { IT: '/covers/NON-E-ORA-IT.jpg', FR: '/covers/NON-E-ORA-FR.jpg', EN: '/covers/NON-E-ORA-EN.jpg' },
   Ghost_Me: { IT: '/covers/GHOST-ME-IT.jpg', EN: '/covers/GHOST-ME-EN.jpg', ES: '/covers/GHOST-ME-ES.jpg', FR: '/covers/GHOST-ME-FR.jpg' },
   Sono_Perfetta: { IT: '/covers/SONO-PERFETTA-IT.jpg', EN: '/covers/SONO-PERFETTA-EN.jpg', ES: '/covers/SONO-PERFETTA-ES.jpg', FR: '/covers/SONO-PERFETTA-FR.jpg' },
 };

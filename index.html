@@ -3079,7 +3079,7 @@ footer { background: rgba(6,6,8,0.8); }
 
       <!-- N°20 -->
       <div class="disco-row reveal" onclick="toggleDiscoRow(this)">
-        <div class="disco-thumb"><div class="disco-thumb-num">20</div><img loading="lazy" src="/covers/SILENZIO.jpg" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" alt="Silenzio — cover" class="disco-cover-img" data-song="Silenzio"></div>
+        <div class="disco-thumb"><div class="disco-thumb-num">20</div><img loading="lazy" src="/covers/SILENZIO-IT.jpg" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" alt="Silenzio — cover" class="disco-cover-img" data-song="Silenzio"></div>
         <div class="disco-info">
           <div class="disco-title notranslate" translate="no"><a href="https://www.patamu.com/index.php/it/certificate/303340-e8b" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(201,168,76,0.4);transition:border-color 0.3s;" onmouseover="this.style.borderBottomColor='var(--gold)'" onmouseout="this.style.borderBottomColor='rgba(201,168,76,0.4)'">Silenzio <span style="font-size:0.45em;vertical-align:middle;color:var(--gold-dim);font-family:var(--font-mono);letter-spacing:0.1em;">PATAMU ↗</span></a></div>
           <div class="disco-subtitle">(Anch'io farò silenzio con te)</div>
@@ -3095,20 +3095,22 @@ footer { background: rgba(6,6,8,0.8); }
               <div class="coming-soon-bubble">✦ COMING SOON ✦</div>
             </div>
             <button class="btn-like" data-song="Silenzio" onclick="toggleLike(this)">♡ LIKE</button>
-            <span class="listen-full">🎧 Titre complet sur Spotify dès sa sortie — date à annoncer <span class="lf-note">(🇮🇹 🇬🇧 🇪🇸 🇫🇷 bientôt)</span></span>
+            <span class="listen-full">🎧 Titre complet sur Spotify dès sa sortie — date à annoncer <span class="lf-note">(🇮🇹 🇬🇧 🇪🇸 🇫🇷 🇷🇺 bientôt)</span></span>
             <div class="flag-btns">
-              <button class="flag-btn" data-song="Silenzio" data-lang="IT" onclick="playPreview(this)"><span class="flag-emoji">🇮🇹</span>IT<span class="flag-coming">🎵 COMING SOON</span></button>
-              <button class="flag-btn" data-song="Silenzio" data-lang="EN" onclick="playPreview(this)"><span class="flag-emoji">🇬🇧</span>EN<span class="flag-coming">🎵 COMING SOON</span></button>
-              <button class="flag-btn" data-song="Silenzio" data-lang="ES" onclick="playPreview(this)"><span class="flag-emoji">🇪🇸</span>ES<span class="flag-coming">🎵 COMING SOON</span></button>
-              <button class="flag-btn" data-song="Silenzio" data-lang="FR" onclick="playPreview(this)"><span class="flag-emoji">🇫🇷</span>FR<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="Silenzio" data-lang="IT" onclick="playPreview(this)"><span class="flag-emoji">🇮🇹</span>IT</button>
+              <button class="flag-btn" data-song="Silenzio" data-lang="EN" onclick="playPreview(this)"><span class="flag-emoji">🇬🇧</span>EN</button>
+              <button class="flag-btn" data-song="Silenzio" data-lang="ES" onclick="playPreview(this)"><span class="flag-emoji">🇪🇸</span>ES</button>
+              <button class="flag-btn" data-song="Silenzio" data-lang="FR" onclick="playPreview(this)"><span class="flag-emoji">🇫🇷</span>FR</button>
+              <button class="flag-btn" data-song="Silenzio" data-lang="RU" onclick="playPreview(this)"><span class="flag-emoji">🇷🇺</span>RU<span class="flag-coming">🎵 COMING SOON</span></button>
             </div>
+            <span class="hook-hint">👈</span>
           </div>
           <div class="disco-patamu">Patamu n° 303340 · ISRC en attente</div>
         </div>
         <div class="disco-panel-meta">
           <div>GENRE <span>Modern Italian Pop · Cinematic Stadium Ballad</span></div>
           <div>VOIX <span>Baryton masculin (LTVox) + chœur stade</span></div>
-          <div>LANGUES <span>IT · EN · FR · ES</span></div>
+          <div>LANGUES <span>IT · EN · FR · ES · (RU bientôt)</span></div>
         </div>
       </div>
 
@@ -4111,7 +4113,7 @@ const audioMap = {
   Quadrifoglio_Blu:  { IT: null, EN: null, ES: null, FR: null },
   Tutto_in_Una_Stanza: { IT: null, EN: null, ES: null, FR: null },
   Era_Qui:           { IT: null, EN: null, ES: null, FR: null },
-  Silenzio:          { IT: null, EN: null, ES: null, FR: null },
+  Silenzio:          { IT: '/audio/SILENZIO-IT-hook.mp3?v=1', EN: '/audio/SILENZIO-EN-hook.mp3?v=1', ES: '/audio/SILENZIO-ES-hook.mp3?v=1', FR: '/audio/SILENZIO-FR-hook.mp3?v=1', RU: null },
   Pupsik:            { IT: null, EN: null, ES: null, FR: null },
   Countdown:         { IT: null, EN: null, ES: null, FR: null },
 };
@@ -4129,6 +4131,7 @@ function toggleDiscoRow(row) {
 // Cover par langue — ajouter une ligne ici quand une nouvelle chanson a ses 4 covers
 const coverMap = {
   Non_E_Ora: { IT: '/covers/NON-E-ORA-IT.jpg', FR: '/covers/NON-E-ORA-FR.jpg', EN: '/covers/NON-E-ORA-EN.jpg' },
+  Silenzio: { IT: '/covers/SILENZIO-IT.jpg', EN: '/covers/SILENZIO-EN.jpg', ES: '/covers/SILENZIO-ES.jpg', FR: '/covers/SILENZIO-FR.jpg', RU: '/covers/SILENZIO-RU.jpg' },
   Perche: { IT: '/covers/PERCHE-IT.jpg', FR: '/covers/PERCHE-FR.jpg', EN: '/covers/PERCHE-EN.jpg', ES: '/covers/PERCHE-ES.jpg' },
   Ghost_Me: { IT: '/covers/GHOST-ME-IT.jpg', EN: '/covers/GHOST-ME-EN.jpg', ES: '/covers/GHOST-ME-ES.jpg', FR: '/covers/GHOST-ME-FR.jpg' },
   Sono_Perfetta: { IT: '/covers/SONO-PERFETTA-IT.jpg', EN: '/covers/SONO-PERFETTA-EN.jpg', ES: '/covers/SONO-PERFETTA-ES.jpg', FR: '/covers/SONO-PERFETTA-FR.jpg' },

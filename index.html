@@ -3295,6 +3295,44 @@ footer { background: rgba(6,6,8,0.8); }
           <div>STATO <span>Coming soon</span></div>
         </div>
       </div>
+      <!-- N°?? — DATING (versions en test) -->
+      <div class="disco-row reveal" onclick="toggleDiscoRow(this)">
+        <div class="disco-thumb"><div class="disco-thumb-num">N/A</div><img loading="lazy" src="/covers/DATING-MASTER.jpg" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;" alt="Dating — cover" class="disco-cover-img" data-song="Dating"></div>
+        <div class="disco-info">
+          <div class="disco-title notranslate" translate="no">DATING</div>
+          <div class="disco-subtitle notranslate" translate="no">(Strange dates)</div>
+          <div class="disco-genre">VERSIONS EN TEST</div>
+        </div>
+        <div class="disco-arrow">▼</div>
+      </div>
+      <div class="disco-panel">
+        <div class="disco-panel-desc">Un vinyle encore sous plastique : des rendez-vous étranges. Les versions sont en test — <em>Dating</em>, bientôt.
+          <div class="disco-panel-actions">
+            <div class="btn-buy-wrap">
+              <button class="btn-buy-cs">🛒 BUY!</button>
+              <div class="coming-soon-bubble">✦ COMING SOON ✦</div>
+            </div>
+            <button class="btn-like" data-song="Dating" onclick="toggleLike(this)">♡ LIKE</button>
+            <span class="listen-full">🎧 COMING SOON <span class="lf-note">(🇮🇹 🇬🇧 🇪🇸 🇫🇷 🇷🇺 bientôt)</span></span>
+            <div class="flag-btns">
+              <button class="flag-btn" data-song="Dating" data-lang="IT" onclick="playPreview(this)"><span class="flag-emoji">🇮🇹</span>IT<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="Dating" data-lang="EN" onclick="playPreview(this)"><span class="flag-emoji">🇬🇧</span>EN<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="Dating" data-lang="ES" onclick="playPreview(this)"><span class="flag-emoji">🇪🇸</span>ES<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="Dating" data-lang="FR" onclick="playPreview(this)"><span class="flag-emoji">🇫🇷</span>FR<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="Dating" data-lang="RU" onclick="playPreview(this)"><span class="flag-emoji">🇷🇺</span>RU<span class="flag-coming">🎵 COMING SOON</span></button>
+              <button class="flag-btn" data-song="Dating" data-lang="ALL" onclick="event.stopPropagation();location.href='/dating/'" title="Écoute réservée"><span class="flag-emoji">🎧</span>ALL</button>
+            </div>
+            <span class="hook-hint">👈</span>
+          </div>
+          <div class="disco-patamu">✦ COMING SOON ✦</div>
+        </div>
+        <div class="disco-panel-meta">
+          <div>GENRE <span>À venir (versions en test)</span></div>
+          <div>VOIX <span>Voix masculine — voix de l'auteur (LTVox)</span></div>
+          <div>LANGUES <span>IT · EN · (ES · FR · RU bientôt)</span></div>
+          <div>STATO <span>Coming soon</span></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -4099,6 +4137,7 @@ const audioMap = {
   Sono_Perfetta:     { IT: '/audio/SONO-PERFETTA-IT-hook.mp3', EN: '/audio/SONO-PERFETTA-EN-hook.mp3?v=1', ES: null, FR: '/audio/SONO-PERFETTA-FR-hook.mp3?v=1' },
   Non_E_Ora:         { IT: '/audio/NON-E-ORA-IT-hook.mp3?v=1', FR: '/audio/NON-E-ORA-FR-hook.mp3?v=1', EN: '/audio/NON-E-ORA-EN-hook.mp3?v=1' },
   Perche:            { IT: '/audio/PERCHE-IT-hook.mp3?v=1' },
+  Dating:            { IT: null, EN: null, ES: null, FR: null, RU: null },
   La_Copertina:      { IT: '/audio/LA-COPERTINA-IT-hook.mp3?v=1', EN: '/audio/LA-COPERTINA-EN-hook.mp3?v=1', ES: '/audio/LA-COPERTINA-ES-hook.mp3?v=1', FR: '/audio/LA-COPERTINA-FR-hook.mp3?v=1', RU: '/audio/LA-COPERTINA-RU-hook.mp3?v=1' },
   Ma_Karma:          { IT: '/audio/MA-KARMA-IT-hook.mp3?v=2', EN: null, ES: null, FR: null },
   Acqua_e_Fuoco:     { IT: null, EN: null, ES: null, FR: '/audio/ACQUA-E-FUOCO-FR-hook.mp3?v=1' },
@@ -4133,6 +4172,7 @@ function toggleDiscoRow(row) {
 const coverMap = {
   Non_E_Ora: { IT: '/covers/NON-E-ORA-IT.jpg', FR: '/covers/NON-E-ORA-FR.jpg', EN: '/covers/NON-E-ORA-EN.jpg' },
   Silenzio: { IT: '/covers/SILENZIO-IT.jpg', EN: '/covers/SILENZIO-EN.jpg', ES: '/covers/SILENZIO-ES.jpg', FR: '/covers/SILENZIO-FR.jpg', RU: '/covers/SILENZIO-RU.jpg' },
+  Dating: { IT: '/covers/DATING-IT.jpg', EN: '/covers/DATING-EN.jpg', ES: '/covers/DATING-ES.jpg', FR: '/covers/DATING-FR.jpg', RU: '/covers/DATING-RU.jpg' },
   Perche: { IT: '/covers/PERCHE-IT.jpg', FR: '/covers/PERCHE-FR.jpg', EN: '/covers/PERCHE-EN.jpg', ES: '/covers/PERCHE-ES.jpg' },
   Ghost_Me: { IT: '/covers/GHOST-ME-IT.jpg', EN: '/covers/GHOST-ME-EN.jpg', ES: '/covers/GHOST-ME-ES.jpg', FR: '/covers/GHOST-ME-FR.jpg' },
   Sono_Perfetta: { IT: '/covers/SONO-PERFETTA-IT.jpg', EN: '/covers/SONO-PERFETTA-EN.jpg', ES: '/covers/SONO-PERFETTA-ES.jpg', FR: '/covers/SONO-PERFETTA-FR.jpg' },
